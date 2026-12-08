@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الذكاء الاصطناعي في التعليم</title>
+<style>
+{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',Tahoma,sans-serif;background:#f4f7f6;color:#1e293b;line-height:1.9;transition:.3s}
+body.dark-mode{background:#0f172a;color:#e2e8f0}
+body.dark-mode p, body.dark-mode td{background:transparent}
+body.dark-mode td{color:#e2e8f0;border-color:#334155}
+.main-header{background:linear-gradient(135deg,#0f4c5c 0%,#0f766e 60%,#134e4a 100%);color:#fff;text-align:center;padding:60px 20px}
+.main-header h1{font-size:40px;font-weight:800}
+.main-header p{font-size:19px;margin:15px 0 22px;color:#ccfbf1}
+button{background:#d97706;color:#fff;border:none;padding:11px 24px;border-radius:30px;font-size:15px;cursor:pointer;font-weight:700;transition:.2s;margin:5px}
+button:hover{background:#b45309;transform:translateY(-2px)}
+.welcome-msg{margin-top:16px;font-size:19px;font-weight:700;color:#fde68a;min-height:30px}
+.container{max-width:860px;margin:35px auto 60px;padding:0 18px}
+.container h2{color:#0f766e;font-size:26px;font-weight:700;margin-top:35px;margin-bottom:18px;border-bottom:3px solid #d97706;padding-bottom:8px;display:inline-block}
+.container h2:first-child{margin-top:0}
+.container p{font-size:18px;margin-bottom:10px}
+.container img{width:100%;border-radius:14px;margin-top:18px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;margin-top:20px;margin-bottom:15px}
+th,td{border:1px solid #e2e8f0;padding:13px;text-align:center;font-size:16px;background:#fff}
+th{background:#0f766e;color:#fff;font-weight:700}
+.hidden-box{display:none;background:#fef3c7;color:#78350f;padding:16px 20px;border-radius:12px;margin-top:16px;border-right:4px solid #d97706;font-weight:500}
+.hidden-box.show{display:block}
+</style>
+</head>
+<body>
+
+<header class="main-header">
+  <h1>الذكاء الاصطناعي في التعليم</h1>
+  <p>بحث علمي عن دور التكنولوجيا في تطوير العملية التعليمية</p>
+  <button id="welcomeBtn">اضغط هنا للترحيب 👋</button>
+  <button id="themeBtn">تغيير لون الخلفية 🌙</button>
+  <p id="welcomeMsg" class="welcome-msg"></p>
+</header>
+
+<main class="container">
+  <h2 id="intro">المقدمة</h2>
+  <p>أصبح الذكاء الاصطناعي جزءًا أساسيًا من حياتنا اليومية، وبدأ يدخل بقوة في مجال التعليم. فهو يساعد المعلم في الشرح، ويساعد الطالب في الفهم، ويجعل التعلم أكثر متعة وتفاعلًا.</p>
+  <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=900&q=80" alt="التعلم والتكنولوجيا">
+
+  <h2 id="benefits">فوائد الذكاء الاصطناعي في التعليم</h2>
+  <p><strong>تخصيص التعلم:</strong> تكييف المحتوى والتمارين حسب مستوى وسرعة كل طالب.</p>
+  <p><strong>مساعدة المعلم:</strong> إعداد الخطط الدراسية، وتوليد الأسئلة، وتصحيح الاختبارات السريعة.</p>
+  <p><strong>الدعم الفوري:</strong> الإجابة عن استفسارات الطلاب وتبسيط المفاهيم الصعبة في أي وقت.</p>
+  <p><strong>إتاحة الفرص:</strong> تقديم أدوات مساعدة للطلاب ذوي الاحتياجات الخاصة وتحسين الترجمة والشرح.</p>
+
+  <table>
+    <thead><tr><th>المجال</th><th>دور الذكاء الاصطناعي</th><th>الأثر المتوقع</th></tr></thead>
+    <tbody>
+      <tr><td>للطالب</td><td>شرح مبسط وتدريبات تفاعلية</td><td>فهم أعمق واستيعاب أسرع</td></tr>
+      <tr><td>للمعلم</td><td>أتمتة المهام الروتينية والتحليل</td><td>تفرغ أكبر للتوجيه والإبداع</td></tr>
+      <tr><td>للإدارة المدرسية</td><td>متابعة الأداء واكتشاف التعثر المبكر</td><td>تحسين جودة المخرجات التعليمية</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="challenges">التحديات</h2>
+  <p><strong>الاعتماد الزائد:</strong> خطر تقليل التفكير النقدي أو الاعتماد على الإجابات الجاهزة.</p>
+  <p><strong>الخصوصية وأمان البيانات:</strong> حماية معلومات الطلاب وسجلاتهم الدراسية.</p>
+  <p><strong>الفجوة الرقمية:</strong> تفاوت توفر الأجهزة والإنترنت عالي السرعة بين الطلاب.</p>
+  <p><strong>دقة المعلومات:</strong> إمكانية ظهور أخطاء أو معلومات غير دقيقة تتطلب مراجعة بشرية.</p>
+
+  <button id="tipBtn">نصيحة للاستخدام السليم 💡</button>
+  <div id="tipBox" class="hidden-box">
+    استخدم أدوات الذكاء الاصطناعي كمساعد للفهم والمراجعة لا كبديل عن التفكير والمذاكرة، وتحقق دائمًا من صحة المعلومات من مصادر موثوقة.
+  </div>
+
+  <h2 id="conclusion">الخاتمة</h2>
+  <p>يمثل الذكاء الاصطناعي أداة قوية لدعم التعليم وتطويره، لكن نجاحه الحقيقي يعتمد على التوازن بين التقنية ودور المعلم والوعي المسؤول لدى الطلاب.</p>
+</main>
+
+<script>
+const welcomeBtn = document.getElementById('welcomeBtn');
+const welcomeMsg = document.getElementById('welcomeMsg');
+const tipBtn = document.getElementById('tipBtn');
+const tipBox = document.getElementById('tipBox');
+const themeBtn = document.getElementById('themeBtn');
+
+welcomeBtn.addEventListener('click', () => {
+  welcomeMsg.textContent = 'أهلًا بك في صفحة البحث عن الذكاء الاصطناعي في التعليم!';
+});
+
+tipBtn.addEventListener('click', () => {
+  tipBox.classList.toggle('show');
+});
+
+themeBtn.addEventListener('click', () => {
+  document.body.classList.toggle('dark-mode');
+  themeBtn.textContent = document.body.classList.contains('dark-mode') ? 'الوضع الفاتح ☀️' : 'تغيير لون الخلفية 🌙';
+});
+</script>
+
+</body>
+</html>
